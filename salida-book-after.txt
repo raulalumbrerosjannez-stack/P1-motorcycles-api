@@ -1,0 +1,13 @@
+HTTP/1.1 200 
+Content-Type: application/json
+Content-Length: 167
+
+{
+  "isbn": "9788437604947",
+  "title": "Cien años de soledad",
+  "author": "Gabriel García Márquez",
+  "genre": "NOVEL",
+  "genreLabel": "Novela",
+  "availableCopies": 2,
+  "available": true
+}

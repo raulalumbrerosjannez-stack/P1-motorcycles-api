@@ -1,0 +1,15 @@
+HTTP/1.1 200 
+Content-Type: application/json
+Transfer-Encoding: chunked
+
+{
+  "id": 1,
+  "isbn": "9788437604947",
+  "title": "Cien años de soledad",
+  "memberId": "M001",
+  "memberName": "Ana López",
+  "loanDate": "2026-11-07",
+  "dueDate": "2026-11-22",
+  "returnDate": "2026-11-07",
+  "status": "RETURNED"
+}

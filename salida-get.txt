@@ -1,0 +1,15 @@
+HTTP/1.1 200 
+Content-Type: application/json
+Content-Length: 190
+
+{
+  "id": 2,
+  "isbn": "9788437602578",
+  "title": "Veinte poemas de amor",
+  "memberId": "M001",
+  "memberName": "Ana López",
+  "loanDate": "2026-11-07",
+  "dueDate": "2026-11-22",
+  "returnDate": null,
+  "status": "ACTIVE"
+}
