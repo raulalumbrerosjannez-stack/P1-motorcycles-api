@@ -5,4 +5,4 @@ logging:
   level:
     com.joyfe.library: debug
   file:
-    name: logs/library-api.log
+    name: logs/motorcycles-api.log
