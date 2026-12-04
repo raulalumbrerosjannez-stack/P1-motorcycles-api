@@ -1,0 +1,24 @@
+meta {
+  name: 05 - Error 409 Concesionario lleno
+  type: http
+  seq: 5
+}
+
+post {
+  url: http://localhost:8080/api/motorcycles
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "vin": "MLHNC5900K5001122",
+    "brand": "Aprilia",
+    "model": "RS 660",
+    "year": 2025,
+    "displacementCc": 659,
+    "price": 11999.00,
+    "category": "SPORT",
+    "dealershipId": 1
+  }
+}

@@ -1,0 +1,24 @@
+meta {
+  name: 10 - Error 400 Datos inválidos
+  type: http
+  seq: 10
+}
+
+post {
+  url: http://localhost:8080/api/motorcycles
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "vin": "TESTBADREQUEST001",
+    "brand": "Suzuki",
+    "model": "GSX-8S",
+    "year": 2025,
+    "displacementCc": 776,
+    "price": -500.00,
+    "category": "NAKED",
+    "dealershipId": 2
+  }
+}
