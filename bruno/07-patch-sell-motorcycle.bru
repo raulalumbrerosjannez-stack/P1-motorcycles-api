@@ -1,0 +1,17 @@
+meta {
+  name: 07 - Vender motocicleta (200)
+  type: http
+  seq: 7
+}
+
+patch {
+  url: http://localhost:8080/api/motorcycles/1
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "sold": true
+  }
+}

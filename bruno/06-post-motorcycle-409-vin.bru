@@ -1,0 +1,24 @@
+meta {
+  name: 06 - Crear motocicleta VIN duplicado (409)
+  type: http
+  seq: 6
+}
+
+post {
+  url: http://localhost:8080/api/motorcycles
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "vin": "JH2PC40058M100001",
+    "brand": "Honda",
+    "model": "CBR600RR",
+    "year": 2024,
+    "displacementCc": 599,
+    "price": 12500.00,
+    "category": "SPORT",
+    "dealershipId": 1
+  }
+}

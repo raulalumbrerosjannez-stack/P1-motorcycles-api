@@ -1,0 +1,20 @@
+meta {
+  name: 02 - Crear concesionario (201)
+  type: http
+  seq: 2
+}
+
+post {
+  url: http://localhost:8080/api/dealerships
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "name": "MotoSevilla Sur",
+    "city": "Sevilla",
+    "maxCapacity": 5,
+    "officialDealer": true
+  }
+}
