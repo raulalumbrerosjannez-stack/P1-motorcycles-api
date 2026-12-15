@@ -1,0 +1,22 @@
+meta {
+  name: 06b POST motorcycle 404 dealership
+  type: http
+  seq: 12
+}
+
+post {
+  url: http://localhost:8080/api/motorcycles
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "brand": "Kawasaki",
+    "model": "Z900",
+    "vin": "JKAZR900000088888",
+    "category": "NAKED",
+    "price": 10299.0,
+    "dealershipId": 999
+  }
+}

@@ -1,0 +1,20 @@
+meta {
+  name: 02b POST dealership 409
+  type: http
+  seq: 3
+}
+
+post {
+  url: http://localhost:8080/api/dealerships
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "name": "MotoMadrid Centro",
+    "city": "Madrid",
+    "maxCapacity": 10,
+    "officialDealer": true
+  }
+}

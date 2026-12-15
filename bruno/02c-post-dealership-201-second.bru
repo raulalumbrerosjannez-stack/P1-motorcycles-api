@@ -1,0 +1,20 @@
+meta {
+  name: 02c POST dealership 201 second
+  type: http
+  seq: 5
+}
+
+post {
+  url: http://localhost:8080/api/dealerships
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "name": "MotoValencia Norte",
+    "city": "Valencia",
+    "maxCapacity": 6,
+    "officialDealer": false
+  }
+}

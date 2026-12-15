@@ -1,0 +1,17 @@
+meta {
+  name: 07b PATCH sell motorcycle 409
+  type: http
+  seq: 14
+}
+
+patch {
+  url: http://localhost:8080/api/motorcycles/1
+  body: json
+  auth: none
+}
+
+body:json {
+  {
+    "sold": true
+  }
+}
