@@ -27,7 +27,7 @@ public class GlobalExceptionHandler {
         MotorcycleAlreadySoldException.class
     })
     public ProblemDetail handleConflict(MotorcyclesException ex) {
-        ProblemDetail problem = ProblemDetail.forStatusAndDetail(HttpStatus.CONFLICT, ex.getMessage());
+        ProblemDetail problem = ProblemDetail.forStatusAndDetail(HttpStatus.BAD_REQUEST, ex.getMessage());
         problem.setTitle("Conflicto de negocio");
         problem.setProperty("timestamp", Instant.now());
         return problem;
