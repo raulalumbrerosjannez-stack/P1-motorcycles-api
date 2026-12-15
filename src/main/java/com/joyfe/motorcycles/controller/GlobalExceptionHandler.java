@@ -23,7 +23,6 @@ public class GlobalExceptionHandler {
 
     @ExceptionHandler({
         DuplicateVinException.class,
-        DealershipCapacityExceededException.class,
         DealershipHasMotorcyclesException.class,
         MotorcycleAlreadySoldException.class
     })
@@ -34,10 +33,10 @@ public class GlobalExceptionHandler {
         return problem;
     }
 
-    @ExceptionHandler(InvalidMotorcycleDataException.class)
-    public ProblemDetail handleBadRequest(InvalidMotorcycleDataException ex) {
+    @ExceptionHandler({InvalidMotorcycleDataException.class, DealershipCapacityExceededException.class})
+    public ProblemDetail handleBadRequest(MotorcyclesException ex) {
         ProblemDetail problem = ProblemDetail.forStatusAndDetail(HttpStatus.BAD_REQUEST, ex.getMessage());
-        problem.setTitle("Datos de entrada no válidos");
+        problem.setTitle("Datos o regla de negocio no válidos");
         problem.setProperty("timestamp", Instant.now());
         return problem;
     }
